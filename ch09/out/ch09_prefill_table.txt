@@ -1,0 +1,30 @@
+PRE 줄 8~10: 주제 12개 (주소 ?i= 는 이 순서의 번호)
+ i 주제         사건 종류                        국내판       영문판       창
+ 0 금리·통화정책    fedcut+fedhike               L:tnx     L:tnx     20
+ 1 물가·인플레이션   cpihot+cpisoft               L:tnx     L:tnx     20
+ 2 고용·경기      crisis                       L:kospi   L:spx     20
+ 3 무역·관세      tariff+tariffoff             L:usdkrw  L:spx     5
+ 4 환율·달러      ns_fxint+kr                  L:usdkrw  L:tnx     5
+ 5 부동산·주택     fedcut+fedhike+ns_repol      L:tnx     L:tnx     20
+ 6 에너지·원자재    war                          L:spx     L:spx     20
+ 7 가상자산       ns_cryacc+ns_cryreg          L:spx     L:spx     20
+ 8 증시·기업      ns_earn+crisis               L:spx     L:spx     20
+ 9 규제·세제      policy                       L:kospi   L:spx     20
+10 연금·복지      fedcut                       L:kospi   L:spx     20
+11 AI·기술      ns_earn                      L:spx     L:qqq     20
+
+PREFILLED 줄 74: ['research/eventback', 'research/reactmap', 'research/triggerscan']
+
+A4_TYPES 줄 53~62: 사건 박물관 사건을 새 종류로 묶음
+  ns_fxint   환율 개입·충격       3건 E07 2022-09-22, E15 2024-08-05, X17 2019-08-05
+  ns_fiscal  재정 쇼크          1건 E08 2022-09-23
+  ns_cryacc  가상자산 사고        1건 E09 2022-05-09
+  ns_cryreg  가상자산 규제·제도     2건 X22 2021-05-19, E10 2024-01-10
+  ns_repol   부동산 정책         1건 E11 2023-01-03
+  ns_pelim   사모·비상장 환매 제한   1건 E14 2022-12-01
+  ns_earn    실적·AI 충격       2건 E12 2022-10-27, X26 2025-01-27
+  ns_exec    경영진 해임·복귀      1건 E13 2023-11-17
+
+PRE 가 쓰는 사건 종류 15 개: cpihot, cpisoft, crisis, fedcut, fedhike, kr, ns_cryacc, ns_cryreg, ns_earn, ns_fxint, ns_repol, policy, tariff, tariffoff, war
+PRE 가 한 번도 넘기지 않는 A4 종류: ['ns_fiscal', 'ns_pelim', 'ns_exec']
+창 분포 {20: 10, 5: 2}

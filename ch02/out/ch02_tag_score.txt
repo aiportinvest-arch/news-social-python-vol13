@@ -1,0 +1,23 @@
+주제 12 개, 약한 키워드 49 개
+
+[tag] 제목 -> 주제
+  가격 인하 행사 시작                                  -> 없음
+  배우 A씨 결혼, 신혼집 아파트 공개                         -> ['부동산·주택']
+  청주가정법원 신청사 이전                                -> 없음
+  전세계 증시 동반 상승                                 -> ['증시·기업']
+  Gold and oil rally on weaker data            -> ['에너지·원자재']
+  Oil slips as dollar firms - Example Wire     -> 없음
+  Federal Reserve Board announces termination  -> ['금리·통화정책']
+
+[score] 제목 -> 점수(구 2점, 낱말 1점, 부정이 크면 -1)
+  금리 인상 우려에 증시 급락                            -> -1
+  경기 침체 우려에도 상승·회복                           -> +0
+  원화 강세로 수입 물가 안정                            -> +1
+  Stocks fall, then rebound to record high   -> +1
+  집값 급등에 대출 규제 강화                            -> -1
+'급등'은 부정 사전에, '급증'은 긍정 사전에 있다: True True
+
+[실제] items.jsonl 2536 줄 가운데 연준 보도자료 21 줄
+  금리·통화정책으로 들어간 줄: 16 | 그 가운데 은행 감독 공지(집행·승인·종료): 10
+  FOMC 의사록 공개 줄: 2 | 주제가 붙은 줄: 0
+  예: Minutes of the Federal Open Market Committee, October 27-28, 2026 -> []

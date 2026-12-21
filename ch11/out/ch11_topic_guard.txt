@@ -1,0 +1,21 @@
+① guard: 목록 밖 값을 섞은 가상 응답
+  base_topic: None
+  event_types: ['rates', 're', 'fomc']
+  asset: spx
+  regime_indicators: ['dgs10', 'vix', 'usd']
+  confidence: 1.0
+  off_scope: False
+② fallback_map: 가장 긴 키워드
+  주택담보대출 금리 오르면? ['금리', '주택'] → 금리·통화정책, ust
+  비트코인 ETF 승인 뒤 ['비트코인'] → 가상자산, btc
+  oil and stock prices ['oil', 'stock'] → 증시·기업, spx
+  오늘 점심 뭐 먹지 [] → None, spx
+③ sim: 재사용 문턱 0.9
+  연준 금리 인상 뒤 집값은? / 연준 금리 인하 뒤 집값은?
+    비율 0.900 sim 0.000 → 새로 계산
+  관세 15% 부과 뒤 환율 / 관세 20% 부과 뒤 환율
+    비율 0.778 sim 0.000 → 새로 계산
+  연준 금리 인상 뒤 집값은? / 연준 금리 인상 뒤에 집값은?
+    비율 0.952 sim 0.952 → 재사용
+  Fed rate hikes and housing / Fed rate cuts and housing
+    비율 0.837 sim 0.000 → 새로 계산
